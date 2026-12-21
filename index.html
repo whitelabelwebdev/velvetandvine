@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Velvet &amp; Vine | Desserts &amp; Coffee Menu</title>
+<meta name="description" content="Menu for Velvet &amp; Vine Desserts &amp; Coffee: milkshakes, nachos, sweet corn, brownie bowls, affogato, strawberry chocolate, hot chocolate, French toast and cold coffee.">
+<meta name="theme-color" content="#fbf7ee">
+<meta property="og:title" content="Velvet &amp; Vine | Desserts &amp; Coffee Menu">
+<meta property="og:description" content="See our full menu of desserts, shakes and coffee.">
+<meta property="og:image" content="share.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#fbf7ee;
+    --paper:#fffdf8;
+    --wine:#8a1d3c;
+    --vine:#1f6b45;
+    --gold:#c9962e;
+    --ink:#4a3426;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:64px}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .bar{
+    position:sticky;top:0;z-index:10;
+    background:rgba(251,247,238,.94);
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+    border-bottom:1px solid #eadfc8;
+  }
+  .chips{
+    display:flex;gap:8px;overflow-x:auto;
+    padding:10px 14px;max-width:720px;margin:0 auto;
+    scrollbar-width:none;
+  }
+  .chips::-webkit-scrollbar{display:none}
+  .chips a{
+    flex:0 0 auto;
+    text-decoration:none;
+    font-size:14px;font-weight:500;
+    color:var(--vine);
+    background:var(--paper);
+    border:1.5px solid #d9cba9;
+    border-radius:999px;
+    padding:8px 14px;
+    white-space:nowrap;
+    transition:background .2s,color .2s,border-color .2s;
+  }
+  .chips a.active{background:var(--vine);color:#fff;border-color:var(--vine)}
+  main{max-width:720px;margin:0 auto;padding:14px 12px 28px}
+  .page{
+    display:block;
+    background:var(--paper);
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 6px 22px rgba(74,52,38,.10);
+    margin-bottom:16px;
+  }
+  .page img{display:block;width:100%;height:auto}
+  .actions{text-align:center;margin:22px 0 6px}
+  .btn{
+    display:inline-block;
+    text-decoration:none;
+    font-weight:600;font-size:16px;
+    color:#fff;background:var(--wine);
+    border-radius:999px;
+    padding:14px 26px;
+    box-shadow:0 4px 14px rgba(138,29,60,.25);
+  }
+  footer{
+    text-align:center;
+    font-size:13px;
+    color:#8b7563;
+    padding:8px 16px 32px;
+  }
+  footer strong{color:var(--wine);font-weight:600}
+  @media (min-width:760px){
+    main{padding-top:24px}
+    .page{margin-bottom:24px}
+  }
+</style>
+</head>
+<body>
+
+<nav class="bar" aria-label="Menu sections">
+  <div class="chips">
+    <a href="#cover" class="active">Home</a>
+    <a href="#shakes">Milkshakes</a>
+    <a href="#shakes">Nachos</a>
+    <a href="#shakes">Sweet Corn</a>
+    <a href="#brownies">Brownie Bowls</a>
+    <a href="#brownies">Affogato</a>
+    <a href="#coffee">Hot Chocolate</a>
+    <a href="#coffee">French Toast</a>
+    <a href="#coffee">Cold Coffee</a>
+  </div>
+</nav>
+
+<main>
+  <section id="cover" class="page">
+    <img src="page-1-cover.jpg" width="864" height="1152"
+         alt="Velvet &amp; Vine Desserts &amp; Coffee menu cover">
+  </section>
+
+  <section id="shakes" class="page">
+    <img src="page-2-milkshake-nachos-corn.jpg" width="864" height="1152" loading="lazy"
+         alt="Milkshake: Chocolate 110, Oreo 120, KitKat 130, Biscoff 150, Nutella 150, Brownie 150. Nachos: Nachos with Salsa 150, Nachos with Cheese Sauce 150, Loaded Nachos 200. Sweet Corn: Masala Corn 100, Lime Corn Masala 120, Corn Chaat 150.">
+  </section>
+
+  <section id="brownies" class="page">
+    <img src="page-3-brownie-bowl-affogato.jpg" width="864" height="1152" loading="lazy"
+         alt="Brownie Bowl: Milk, Dark or White 120, Triple Chocolate 150, Nutella Brownie 200, Banana or Strawberry 200, Mix Fruits Brownie 250. Affogato 150. Signature Drip and Dip Platter 300. Strawberry Chocolate: Milk, Dark or White 100, Triple Chocolate 150, Nutella Club 200, Mix Fruit Nutella 250.">
+  </section>
+
+  <section id="coffee" class="page">
+    <img src="page-4-hot-chocolate-coffee.jpg" width="864" height="1152" loading="lazy"
+         alt="Hot Chocolate: Classic Hot Chocolate 120, Marshmallow Truffle 150. French Toast: Banana Chocolate 150, Strawberry Chocolate 190. Cold Coffee: Classic Cold Coffee 100, Bournvita Coffee 120, Chocolate Coffee 150, Oreo Coffee 170, Strawberry Iced Latte 250.">
+  </section>
+
+  <div class="actions">
+    <a class="btn" href="velvet-and-vine-menu.pdf" download>Download menu (PDF)</a>
+  </div>
+</main>
+
+<footer>All prices in ₹. Thank you for visiting <strong>Velvet &amp; Vine</strong>.</footer>
+
+<script>
+  // Highlight the chip for the page currently on screen
+  (function(){
+    var chips = Array.prototype.slice.call(document.querySelectorAll('.chips a'));
+    var sections = document.querySelectorAll('main .page');
+    if(!('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(!e.isIntersecting) return;
+        var id = '#' + e.target.id, first = null;
+        chips.forEach(function(c){
+          var on = c.getAttribute('href') === id;
+          c.classList.toggle('active', on);
+          if(on && !first) first = c;
+        });
+        if(first) first.scrollIntoView({block:'nearest', inline:'start', behavior:'smooth'});
+      });
+    }, {rootMargin:'-40% 0px -55% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  })();
+</script>
+</body>
+</html>
