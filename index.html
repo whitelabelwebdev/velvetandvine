@@ -127,6 +127,9 @@ section.blk{padding:5rem 0}
 .review .stars{color:var(--gold);font-size:1.4rem;letter-spacing:.2rem}
 .review blockquote{font-family:Cardo,serif;font-style:italic;font-size:1.45rem;line-height:1.45;margin:1rem 0 1.2rem}
 .review small{opacity:.85}
+.review .rv+.rv{margin-top:1.4rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.25)}
+.review .rt{font:700 .85rem Inter,sans-serif;color:#fff;letter-spacing:0;vertical-align:3px;margin-left:.3rem}
+.review blockquote{font-size:1.25rem}
 .review:after{content:"\201C";position:absolute;right:1.2rem;bottom:-3.5rem;font:800 14rem Bitter,serif;opacity:.12}
 
 /* visit */
@@ -245,10 +248,17 @@ body.open .scrim{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
     <a class="btn btn-zo" style="margin-top:1.4rem" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order now on Zomato</a>
   </div>
   <div class="card review">
-    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-    <blockquote>So humble and dedicated to giving the best service to the customer. I received a thank you msg as well with my order which made me feel delighted.</blockquote>
-    <small>A customer on Zomato, about our chocolate strawberries</small>
-    <div style="margin-top:1.2rem;position:relative;z-index:1"><a class="btn" style="background:#fff;color:var(--wine)" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Try them on Zomato</a></div>
+    <div class="rv">
+      <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; <span class="rt">5 / 5</span></div>
+      <blockquote>The food was very nice. I ordered pasta and nachos, which tasted amazing and were thoroughly enjoyed, and the hot chocolate added the best touch.</blockquote>
+      <small>A customer on Zomato</small>
+    </div>
+    <div class="rv">
+      <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; <span class="rt">5 / 5</span></div>
+      <blockquote>So humble and dedicated to giving the best service to the customer. I received a thank you msg as well with my order which made me feel delighted.</blockquote>
+      <small>A customer on Zomato, about our chocolate strawberries</small>
+    </div>
+    <div style="margin-top:1.2rem;position:relative;z-index:1"><a class="btn" style="background:#fff;color:var(--wine)" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order on Zomato</a></div>
   </div>
 </div></section>
 
