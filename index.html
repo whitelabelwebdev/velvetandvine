@@ -127,7 +127,15 @@ section.blk{padding:5rem 0}
 .review .stars{color:var(--gold);font-size:1.4rem;letter-spacing:.2rem}
 .review blockquote{font-family:Cardo,serif;font-style:italic;font-size:1.45rem;line-height:1.45;margin:1rem 0 1.2rem}
 .review small{opacity:.85}
-.review .rv+.rv{margin-top:1.4rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.25)}
+.review .rk{color:#F6E3A1}.review .rk:before{background:#F6E3A1}
+.rslider{overflow:hidden;position:relative;z-index:1;margin-top:.8rem}
+.rtrack{display:flex;transition:transform .6s ease}
+.rv{flex:0 0 100%;padding-right:.5rem}
+.rnav{display:flex;align-items:center;gap:.8rem;margin-top:1rem;position:relative;z-index:1}
+.rarrow{width:2.3rem;height:2.3rem;border-radius:50%;border:1.5px solid rgba(255,255,255,.6);background:transparent;color:#fff;font-size:1.4rem;line-height:1;cursor:pointer}
+.rdots{display:flex;gap:.45rem}
+.rdots button{width:.6rem;height:.6rem;border-radius:999px;border:0;background:rgba(255,255,255,.45);cursor:pointer;padding:0;transition:width .3s}
+.rdots button.on{width:1.6rem;background:#fff}
 .review .rt{font:700 .85rem Inter,sans-serif;color:#fff;letter-spacing:0;vertical-align:3px;margin-left:.3rem}
 .review blockquote{font-size:1.25rem}
 .review:after{content:"\201C";position:absolute;right:1.2rem;bottom:-3.5rem;font:800 14rem Bitter,serif;opacity:.12}
@@ -248,16 +256,13 @@ body.open .scrim{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
     <a class="btn btn-zo" style="margin-top:1.4rem" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order now on Zomato</a>
   </div>
   <div class="card review">
-    <div class="rv">
-      <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; <span class="rt">5 / 5</span></div>
-      <blockquote>The food was very nice. I ordered pasta and nachos, which tasted amazing and were thoroughly enjoyed, and the hot chocolate added the best touch.</blockquote>
-      <small>A customer on Zomato</small>
-    </div>
-    <div class="rv">
-      <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; <span class="rt">5 / 5</span></div>
-      <blockquote>So humble and dedicated to giving the best service to the customer. I received a thank you msg as well with my order which made me feel delighted.</blockquote>
-      <small>A customer on Zomato, about our chocolate strawberries</small>
-    </div>
+    <span class="kick rk">What customers say</span>
+    <div class="rslider" id="rslider"><div class="rtrack" id="rtrack">
+        <div class="rv"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; <span class="rt">5 / 5</span></div><blockquote>The food was very nice. I ordered pasta and nachos, which tasted amazing and were thoroughly enjoyed, and the hot chocolate added the best touch.</blockquote><small>A customer on Zomato, about our pasta, nachos and hot chocolate</small></div>
+        <div class="rv"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; <span class="rt">5 / 5</span></div><blockquote>Absolutely loved the Triple Strawberry Chocolate from Velvet &amp; Vine! A perfect treat for strawberry and chocolate lovers. Great value for money and definitely worth ordering again. Highly recommended!</blockquote><small>A customer on Zomato, about our Triple Strawberry Chocolate</small></div>
+        <div class="rv"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733; <span class="rt">5 / 5</span></div><blockquote>So humble and dedicated to giving the best service to the customer. I received a thank you msg as well with my order which made me feel delighted.</blockquote><small>A customer on Zomato, about our chocolate strawberries</small></div>
+    </div></div>
+    <div class="rnav"><button class="rarrow" aria-label="Previous review" onclick="rgo(-1)">&#8249;</button><div class="rdots" id="rdots"></div><button class="rarrow" aria-label="Next review" onclick="rgo(1)">&#8250;</button></div>
     <div style="margin-top:1.2rem;position:relative;z-index:1"><a class="btn" style="background:#fff;color:var(--wine)" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order on Zomato</a></div>
   </div>
 </div></section>
@@ -335,6 +340,16 @@ function render(){
 // highlight chip for the section in view
 const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
 render();document.querySelectorAll('.cat').forEach(c=>obs.observe(c));
+
+// review slider
+let ri=0;const rt=document.getElementById('rtrack'),rn=rt.children.length,rd=document.getElementById('rdots');
+rd.innerHTML=[...Array(rn)].map((_,i)=>`<button aria-label="Review ${i+1}" onclick="rshow(${i})"></button>`).join('');
+function rshow(i){ri=(i+rn)%rn;rt.style.transform=`translateX(-${ri*100}%)`;[...rd.children].forEach((d,k)=>d.classList.toggle('on',k===ri));rreset()}
+function rgo(d){rshow(ri+d)}
+let rtimer;function rreset(){clearInterval(rtimer);rtimer=setInterval(()=>rgo(1),5000)}
+const rs=document.getElementById('rslider');rs.addEventListener('mouseenter',()=>clearInterval(rtimer));rs.addEventListener('mouseleave',rreset);
+let rx=null;rs.addEventListener('touchstart',e=>rx=e.touches[0].clientX,{passive:true});rs.addEventListener('touchend',e=>{if(rx===null)return;const dx=e.changedTouches[0].clientX-rx;if(Math.abs(dx)>40)rgo(dx<0?1:-1);rx=null});
+rshow(0);
 </script>
 </body>
 </html>
