@@ -115,6 +115,17 @@ section.blk{padding:5rem 0}
 .card2 .pr{font-family:Bitter,serif;font-weight:800;font-size:1.05rem}
 .veg{display:inline-block;width:12px;height:12px;border:1.5px solid #2e7d32;border-radius:2px;position:relative;margin-right:.35rem;vertical-align:-1px}
 .veg:after{content:"";position:absolute;inset:2px;border-radius:50%;background:#2e7d32}
+.catgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.cattile{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.cattile:hover{transform:translateY(-4px);box-shadow:0 18px 30px -18px rgba(59,31,20,.5)}
+.cattile .ci{position:relative;aspect-ratio:4/3;overflow:hidden;background:#efe4d6}
+.cattile .ci img{width:100%;height:100%;object-fit:cover}
+.cattile .cb{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.3rem;flex:1}
+.cattile h3{font-size:1.2rem;color:var(--cocoa)}
+.cattile p{font-size:.85rem;color:#6b4d40;flex:1}
+.cattile .cf{display:flex;justify-content:space-between;align-items:center;margin-top:.5rem;font-size:.8rem;color:#8a6d60}
+.cattile .go{background:#E23744;color:#fff;border-radius:999px;padding:.35rem .8rem;font-weight:600}
+.cattile .il{position:absolute;right:6px;bottom:6px;background:rgba(0,0,0,.55);color:#fff;font-size:.62rem;padding:.12rem .45rem;border-radius:999px}
 .illus{font-size:.8rem;color:#8a6d60;margin:-1rem 0 1.5rem}
 
 /* how + review */
@@ -192,7 +203,7 @@ body.open .scrim{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
 
 @media (max-width:960px){
   .hero .wrap{grid-template-columns:1fr}.collage{height:420px;max-width:520px;margin:0 auto;width:100%}
-  .picks{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(3,1fr)}.duo,.visit{grid-template-columns:1fr}
+  .picks{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(3,1fr)}.catgrid{grid-template-columns:repeat(3,1fr)}.duo,.visit{grid-template-columns:1fr}
   .nav ul{display:none}.hdr-menu{margin-left:auto}
 }
 @media (max-width:560px){
@@ -200,7 +211,7 @@ body.open .scrim{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
   .picks{gap:.8rem}.pick .bd{padding:.8rem}.pick h3{font-size:1rem}.pick p{display:none}
   .row{flex-direction:column;align-items:flex-start;gap:.5rem}
   .card{padding:1.5rem}.review blockquote{font-size:1.2rem}.vlist b{min-width:6rem}
-  .grid{grid-template-columns:repeat(2,1fr);gap:.7rem}.card2 .nm{font-size:.86rem}.card2 .bd{padding:.6rem .65rem .7rem}.brand b{font-size:1.05rem}.hdr-menu{display:none}.hdr-order{margin-left:auto}
+  .grid{grid-template-columns:repeat(2,1fr);gap:.7rem}.catgrid{grid-template-columns:repeat(2,1fr);gap:.7rem}.cattile h3{font-size:1rem}.cattile p{font-size:.78rem}.cattile .cf{flex-direction:column;align-items:flex-start;gap:.4rem}.cattile .cb{padding:.7rem}.card2 .nm{font-size:.86rem}.card2 .bd{padding:.6rem .65rem .7rem}.brand b{font-size:1.05rem}.hdr-menu{display:none}.hdr-order{margin-left:auto}
 }
 </style>
 </head>
@@ -227,7 +238,7 @@ body.open .scrim{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
   </div>
   <div class="collage" aria-hidden="true">
     <div class="pol p2"><img src="images/cold-coffee.jpg" alt=""><span>Cold coffee</span></div>
-    <div class="pol p1"><img src="images/french-toast.jpg" alt=""><span>Top seller French toast</span></div>
+    <div class="pol p1"><img src="images/french-toast.jpg" alt=""><span>French toast</span></div>
     <div class="pol p3"><img src="images/combo.jpg" alt=""><span>French toast &amp; hot chocolate</span></div>
     <div class="stampbadge">TOP<br>SELLER<br>&#9733;</div>
   </div>
@@ -242,9 +253,7 @@ body.open .scrim{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
 
 <section class="band"><div class="wrap"><div><b>Craving something sweet right now?</b><span>Our top sellers are one tap away on Zomato.</span></div><div class="bandbtns"><a class="btn btn-ghost bandmenu" href="menu.pdf" target="_blank" rel="noopener">View menu</a><a class="btn btn-zo" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order now</a></div></div></section>
 <section class="blk menuwrap" id="menu"><div class="wrap">
-  <div class="head"><h2>The full <em class="s">menu</em></h2><div><p>Every item, every price. Tap Order on any dish to get it on Zomato.</p><div class="headbtns"><a class="btn btn-wine" href="menu.pdf" target="_blank" rel="noopener">View menu PDF</a><a class="btn btn-zo" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order now</a></div></div></div>
-  <nav class="chips" id="chips"></nav>
-  <p class="illus">Photos are of our own dishes, except those marked &ldquo;Sample photo&rdquo;.</p>
+  <div class="head"><h2>What we <em class="s">make</em></h2><div><p>12 categories of fresh pasta, snacks, desserts and drinks. See every dish and price in our menu.</p><div class="headbtns"><a class="btn btn-wine" href="menu.pdf" target="_blank" rel="noopener">View menu PDF</a><a class="btn btn-zo" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order now</a></div></div></div>
   <div class="cats" id="cats"></div>
 </div></section>
 
@@ -339,13 +348,13 @@ const ZLINK='https://zomato.onelink.me/xqzv/07jbt4tf';
 function ctl(){return `<a class="ordbtn" href="${ZLINK}" target="_blank" rel="noopener">Order</a>`}
 function render(){
  document.getElementById('picksGrid').innerHTML=PICKS.map(([n,img,tag,d])=>`<article class="pick"><div class="ph"><img src="${img}" alt="${esc(n)}" loading="lazy"></div><div class="bd"><span class="tag">${tag}</span><h3>${esc(n)}</h3><p>${esc(d)}</p><div class="row"><span class="price">${rupee(PRICE[n])}</span><span class="c" data-item="${esc(n)}">${ctl(n)}</span></div></div></article>`).join('');
- document.getElementById('cats').innerHTML=MENU.map(([c,items])=>`<div class="cat" id="c-${slug(c)}"><h3>${esc(c)} <small>${items.length} items</small></h3><div class="grid">${items.map(([n,p,b])=>{const [src,st]=imgFor(n,c);return `<article class="card2"><div class="im"><img src="${src}" alt="${esc(n)}" loading="lazy" onerror="this.onerror=null;this.src='images/logo.png';this.style.objectFit='contain'">${b?`<span class="bx">${b}</span>`:''}${st?'<span class="il">Sample photo</span>':''}</div><div class="bd"><span class="nm"><i class="veg" title="Veg"></i>${esc(n)}</span><div class="row"><span class="pr">${rupee(p)}</span><span class="c" data-item="${esc(n)}">${ctl(n)}</span></div></div></article>`}).join('')}</div></div>`).join('');
- document.getElementById('chips').innerHTML=MENU.map(([c],i)=>`<a class="chip${i?'':' on'}" href="#c-${slug(c)}">${esc(c)}</a>`).join('');
+ const CATIMG={"Pasta":Z+"f8e/f746e8f397cf84d18b9111d94ce08f8e.jpg"+ZQ,"Spaghetti":Z+"997/f20537868bf118865eb672c353495997.jpg"+ZQ,"Sandwiches & Panini":Z+"279/254d309c8e9d0fd966025b83a524f279.jpg"+ZQ,"Nachos":Z+"84b/6b3f30e85c5b8b990a1e34b61346584b.jpg"+ZQ,"Corn & Chaat":Z+"833/e1548427e324c14a8461edbd045a8833.jpeg"+ZQ,"French Toast":"images/french-toast.jpg","Brownie Bowls":U+STOCK["Brownie Bowls"]+UQ,"Strawberry Chocolate":Z+"442/65201c382f83b8d112ec3079cf357442.jpg"+ZQ,"Crepes":Z+"428/e8c19a33a9a04abf33ff38969604c428.jpg"+ZQ,"Milkshakes":Z+"698/5ad60ea546aff7c867d75d227012d698.jpg"+ZQ,"Hot Chocolate":"images/hot-chocolate.jpg","Cold Coffee":"images/cold-coffee.jpg"};
+ const CATSUB={"Pasta":"Alfredo, Arrabbiata, Pesto Truffle","Spaghetti":"Aglio e Olio, La Tomatina","Sandwiches & Panini":"Paneer, Mexican Fiesta, Panino","Nachos":"Salsa, cheese sauce, loaded","Corn & Chaat":"Masala corn and corn chaat","French Toast":"Our top seller","Brownie Bowls":"Milk, dark, white and more","Strawberry Chocolate":"Chocolate dipped strawberries","Crepes":"Nutella, Love from France","Milkshakes":"Oreo, KitKat, Biscoff, Nutella","Hot Chocolate":"Classic and marshmallow","Cold Coffee":"Classic, Oreo, iced latte"};
+ document.getElementById('cats').innerHTML='<div class="catgrid">'+MENU.map(([c,items])=>{const from=Math.min(...items.map(x=>x[1]));const st=CATIMG[c].includes('unsplash');return `<a class="cattile" href="${ZLINK}" target="_blank" rel="noopener"><div class="ci"><img src="${CATIMG[c]}" alt="${esc(c)}" loading="lazy" onerror="this.onerror=null;this.src='images/logo.png';this.style.objectFit='contain'">${st?'<span class="il">Sample photo</span>':''}</div><div class="cb"><h3>${esc(c)}</h3><p>${CATSUB[c]}</p><div class="cf"><span>${items.length} items &middot; from ${rupee(from)}</span><span class="go">Order &rarr;</span></div></div></a>`}).join('')+'</div>';
  const t=MENU.map(([c])=>`<span>${esc(c)}</span><i>&#10022;</i>`).join('');document.getElementById('tick').innerHTML=t+t;
 }
 // highlight chip for the section in view
-const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
-render();document.querySelectorAll('.cat').forEach(c=>obs.observe(c));
+render();
 
 // review slider
 let ri=0;const rt=document.getElementById('rtrack'),rn=rt.children.length,rd=document.getElementById('rdots');
