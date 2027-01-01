@@ -39,7 +39,7 @@ header.top{position:sticky;top:0;z-index:40;background:rgba(247,239,228,.92);bac
 .brand img{width:48px;height:48px}
 .brand b{font-family:Bitter,serif;font-size:1.25rem}
 .nav ul{display:flex;gap:1.4rem;list-style:none;margin-left:auto}
-.hdr-order{white-space:nowrap}
+.hdr-order,.hdr-menu{white-space:nowrap}
 .nav ul a{text-decoration:none;font-weight:500;font-size:.95rem}
 .nav ul a:hover{color:var(--wine)}
 .cartbtn{display:inline-flex;align-items:center;gap:.5rem;background:var(--cocoa);color:#fff;border:0;border-radius:999px;padding:.6rem 1rem;font:600 .9rem Inter,sans-serif;cursor:pointer}
@@ -156,6 +156,8 @@ section.blk{padding:5rem 0}
 .band .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;flex-wrap:wrap}
 .band b{display:block;font:800 1.6rem Bitter,serif}.band span{opacity:.88}
 .band .btn-zo{background:#fff;color:#E23744;font-weight:700}
+.bandbtns,.headbtns{display:flex;gap:.6rem;flex-wrap:wrap}.headbtns{margin-top:.9rem}
+.bandmenu{border-color:#fff !important;color:#fff !important}
 .ordbtn{background:#E23744;color:#fff;border-radius:999px;padding:.5rem 1.05rem;font:600 .85rem Inter,sans-serif;text-decoration:none;white-space:nowrap}
 footer{padding:2.5rem 0 6rem;font-size:.88rem;color:#6b4d40}
 footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:1.5rem}
@@ -183,20 +185,22 @@ body.open .scrim{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
 
 /* mobile bar */
 .mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;text-decoration:none;align-items:center;justify-content:space-between;background:var(--cocoa);color:#fff;border-radius:16px;padding:.8rem 1rem;box-shadow:0 14px 30px -12px rgba(0,0,0,.55);border:0;font:600 .95rem Inter,sans-serif;cursor:pointer}
-.mbar{background:#E23744 !important}
+.mbar{background:var(--cocoa) !important;padding:.45rem !important;gap:.45rem}
+.mbar a{flex:1;text-align:center;text-decoration:none;border-radius:11px;padding:.7rem .4rem;font:600 .92rem Inter,sans-serif;color:#fff}
+.mb-menu{background:rgba(255,255,255,.12)}.mb-order{background:#E23744;flex:1.6 !important}
 @media (max-width:960px){.mbar{display:flex}}
 
 @media (max-width:960px){
   .hero .wrap{grid-template-columns:1fr}.collage{height:420px;max-width:520px;margin:0 auto;width:100%}
   .picks{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(3,1fr)}.duo,.visit{grid-template-columns:1fr}
-  .nav ul{display:none}.hdr-order{margin-left:auto}
+  .nav ul{display:none}.hdr-menu{margin-left:auto}
 }
 @media (max-width:560px){
   .hero{padding-top:2.5rem}.collage{height:340px}.stampbadge{width:76px;height:76px;font-size:.66rem}
   .picks{gap:.8rem}.pick .bd{padding:.8rem}.pick h3{font-size:1rem}.pick p{display:none}
   .row{flex-direction:column;align-items:flex-start;gap:.5rem}
   .card{padding:1.5rem}.review blockquote{font-size:1.2rem}.vlist b{min-width:6rem}
-  .grid{grid-template-columns:repeat(2,1fr);gap:.7rem}.card2 .nm{font-size:.86rem}.card2 .bd{padding:.6rem .65rem .7rem}.brand b{font-size:1.05rem}.cartbtn .lbl{display:none}
+  .grid{grid-template-columns:repeat(2,1fr);gap:.7rem}.card2 .nm{font-size:.86rem}.card2 .bd{padding:.6rem .65rem .7rem}.brand b{font-size:1.05rem}.hdr-menu{display:none}.hdr-order{margin-left:auto}
 }
 </style>
 </head>
@@ -205,6 +209,7 @@ body.open .scrim{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
 <header class="top"><div class="wrap nav">
   <a class="brand" href="#top"><img src="images/logo.png" alt="Velvet & Vine logo"><b>Velvet &amp; Vine</b></a>
   <ul><li><a href="#picks">Top picks</a></li><li><a href="#menu">Menu</a></li><li><a href="#how">How to order</a></li><li><a href="#visit">Find us</a></li></ul>
+  <a class="btn btn-ghost hdr-menu" href="menu.pdf" target="_blank" rel="noopener" style="padding:.55rem 1rem;font-size:.9rem">View menu</a>
   <a class="btn btn-zo hdr-order" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener" style="padding:.6rem 1.1rem;font-size:.9rem">Order now</a>
 </div></header>
 
@@ -216,7 +221,7 @@ body.open .scrim{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
     <p class="lead">Creamy pastas, loaded nachos, brownie bowls, chocolate dipped strawberries and our famous Strawberry Chocolate French Toast. Fresh, hot and delivered to your door. Order in a few taps on Zomato.</p>
     <div class="ctas">
       <a class="btn btn-zo" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order now on Zomato</a>
-      <a class="btn btn-ghost" href="#menu">See the menu</a>
+      <a class="btn btn-wine" href="menu.pdf" target="_blank" rel="noopener">View full menu (PDF)</a>
     </div>
     <div class="facts"><div><b>11 AM &ndash; 2 AM</b>Open every day</div><div><b>58 items</b>From &#8377;85</div><div><b>On Zomato</b>Search &ldquo;Velvet &amp; Vine&rdquo;</div></div>
   </div>
@@ -235,15 +240,15 @@ body.open .scrim{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
   <div class="picks" id="picksGrid"></div>
 </div></section>
 
-<section class="band"><div class="wrap"><div><b>Craving something sweet right now?</b><span>Our top sellers are one tap away on Zomato.</span></div><a class="btn btn-zo" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order now</a></div></section>
+<section class="band"><div class="wrap"><div><b>Craving something sweet right now?</b><span>Our top sellers are one tap away on Zomato.</span></div><div class="bandbtns"><a class="btn btn-ghost bandmenu" href="menu.pdf" target="_blank" rel="noopener">View menu</a><a class="btn btn-zo" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order now</a></div></div></section>
 <section class="blk menuwrap" id="menu"><div class="wrap">
-  <div class="head"><h2>The full <em class="s">menu</em></h2><p>Every item, every price. Tap Order on any dish to get it on Zomato.</p></div>
+  <div class="head"><h2>The full <em class="s">menu</em></h2><div><p>Every item, every price. Tap Order on any dish to get it on Zomato.</p><div class="headbtns"><a class="btn btn-wine" href="menu.pdf" target="_blank" rel="noopener">View menu PDF</a><a class="btn btn-zo" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order now</a></div></div></div>
   <nav class="chips" id="chips"></nav>
   <p class="illus">Photos are of our own dishes, except those marked &ldquo;Sample photo&rdquo;.</p>
   <div class="cats" id="cats"></div>
 </div></section>
 
-<section class="band"><div class="wrap"><div><b>Found your favourite?</b><span>Order it on Zomato and we&rsquo;ll make it fresh.</span></div><a class="btn btn-zo" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order on Zomato</a></div></section>
+<section class="band"><div class="wrap"><div><b>Found your favourite?</b><span>Order it on Zomato and we&rsquo;ll make it fresh.</span></div><div class="bandbtns"><a class="btn btn-ghost bandmenu" href="menu.pdf" target="_blank" rel="noopener">View menu</a><a class="btn btn-zo" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order on Zomato</a></div></div></section>
 <section class="blk" id="how"><div class="wrap duo">
   <div class="card">
     <span class="kick">How to order</span>
@@ -253,7 +258,7 @@ body.open .scrim{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
       <li><div><b>Pick your favourites</b><br>Add pasta, nachos, brownie bowls, hot chocolate and more to your cart.</div></li>
       <li><div><b>Pay and relax</b><br>We make it fresh and Zomato delivers it to your door.</div></li>
     </ol>
-    <a class="btn btn-zo" style="margin-top:1.4rem" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order now on Zomato</a>
+    <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem"><a class="btn btn-zo" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order now on Zomato</a><a class="btn btn-ghost" href="menu.pdf" target="_blank" rel="noopener">View menu (PDF)</a></div>
   </div>
   <div class="card review">
     <span class="kick rk">What customers say</span>
@@ -286,6 +291,7 @@ body.open .scrim{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
     <p style="margin:.3rem 0 1.4rem;opacity:.85">Fresh desserts, pasta and coffee, delivered. Open every day till 2 AM.</p>
     <div class="btns">
       <a class="btn btn-zo" style="justify-content:center;font-size:1.05rem;padding:1.05rem" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order now on Zomato</a>
+      <a class="btn btn-ghost" style="justify-content:center;border-color:var(--cream);color:var(--cream)" href="menu.pdf" target="_blank" rel="noopener">View full menu (PDF)</a>
     </div>
   </div>
 </div></section>
@@ -293,10 +299,10 @@ body.open .scrim{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
 
 <footer><div class="wrap">
   <span>&copy; 2027 Velvet &amp; Vine &middot; Desserts, coffee &amp; more &middot; Jagatpur, Ahmedabad</span>
-  <span><a href="https://www.instagram.com/velvet_and_vine_60/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order on Zomato</a> &middot; <a href="#top">Back to top</a></span>
+  <span><a href="https://www.instagram.com/velvet_and_vine_60/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order on Zomato</a> &middot; <a href="menu.pdf" target="_blank" rel="noopener">Menu (PDF)</a> &middot; <a href="#top">Back to top</a></span>
 </div></footer>
 
-<a class="mbar" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener"><span>Velvet &amp; Vine on Zomato</span><span>Order now &rarr;</span></a>
+<div class="mbar"><a class="mb-menu" href="menu.pdf" target="_blank" rel="noopener">View menu</a><a class="mb-order" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order now on Zomato &rarr;</a></div>
 
 
 <script>
