@@ -22,7 +22,7 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{font-family:Inter,system-ui,sans-serif;color:var(--cocoa);background:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
-.wrap{width:min(1160px,92vw);margin:0 auto}
+.wrap{width:min(1160px,calc(100% - 36px));margin:0 auto}
 h1,h2,h3{font-family:Bitter,serif;font-weight:800;line-height:1.08}
 em.s{font-family:Cardo,serif;font-style:italic;font-weight:400;color:var(--wine)}
 .btn{display:inline-flex;align-items:center;gap:.5rem;border:0;cursor:pointer;font:600 .98rem Inter,sans-serif;padding:.9rem 1.35rem;border-radius:999px;text-decoration:none;transition:transform .15s,box-shadow .15s}
@@ -144,8 +144,8 @@ section.blk{padding:5rem 0}
 .rv{flex:0 0 100%;padding-right:.5rem}
 .rnav{display:flex;align-items:center;gap:.8rem;margin-top:1rem;position:relative;z-index:1}
 .rarrow{width:2.3rem;height:2.3rem;border-radius:50%;border:1.5px solid rgba(255,255,255,.6);background:transparent;color:#fff;font-size:1.4rem;line-height:1;cursor:pointer}
-.rdots{display:flex;gap:.45rem}
-.rdots button{width:.6rem;height:.6rem;border-radius:999px;border:0;background:rgba(255,255,255,.45);cursor:pointer;padding:0;transition:width .3s}
+.rdots{display:flex;gap:0}
+.rdots button{width:.6rem;height:.6rem;box-sizing:content-box;border-radius:999px;border:0;background:rgba(255,255,255,.45);background-clip:content-box;cursor:pointer;padding:12px 5px;transition:width .3s}
 .rdots button.on{width:1.6rem;background:#fff}
 .review .rt{font:700 .85rem Inter,sans-serif;color:#fff;letter-spacing:0;vertical-align:3px;margin-left:.3rem}
 .review blockquote{font-size:1.25rem}
@@ -212,6 +212,16 @@ body.open .scrim{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
   .row{flex-direction:column;align-items:flex-start;gap:.5rem}
   .card{padding:1.5rem}.review blockquote{font-size:1.2rem}.vlist b{min-width:6rem}
   .grid{grid-template-columns:repeat(2,1fr);gap:.7rem}.catgrid{grid-template-columns:repeat(2,1fr);gap:.7rem}.cattile h3{font-size:1rem}.cattile p{font-size:.78rem}.cattile .cf{flex-direction:column;align-items:flex-start;gap:.4rem}.cattile .cb{padding:.7rem}.card2 .nm{font-size:.86rem}.card2 .bd{padding:.6rem .65rem .7rem}.brand b{font-size:1.05rem}.hdr-menu{display:none}.hdr-order{margin-left:auto}
+}
+
+@media (max-width:400px){
+  .mb-order .long{display:none}
+  .pol span{font-size:.78rem;bottom:8px}.pol{padding:7px 7px 30px}
+  .collage{height:300px}
+  .hero h1{font-size:2.3rem}
+  .btn{padding:.8rem 1.1rem}
+  .brand img{width:40px;height:40px}
+  .hdr-order{padding:.5rem .85rem !important;font-size:.85rem !important}
 }
 </style>
 </head>
@@ -311,7 +321,7 @@ body.open .scrim{opacity:1;pointer-events:auto}body.open .drawer{transform:none}
   <span><a href="https://www.instagram.com/velvet_and_vine_60/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order on Zomato</a> &middot; <a href="menu.pdf" target="_blank" rel="noopener">Menu (PDF)</a> &middot; <a href="#top">Back to top</a></span>
 </div></footer>
 
-<div class="mbar"><a class="mb-menu" href="menu.pdf" target="_blank" rel="noopener">View menu</a><a class="mb-order" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order now on Zomato &rarr;</a></div>
+<div class="mbar"><a class="mb-menu" href="menu.pdf" target="_blank" rel="noopener">View menu</a><a class="mb-order" href="https://zomato.onelink.me/xqzv/07jbt4tf" target="_blank" rel="noopener">Order now<span class="long"> on Zomato</span> &rarr;</a></div>
 
 
 <script>
