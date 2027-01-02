@@ -55,12 +55,6 @@
    "nutella-crepe.jpg",
    "Soft crepe with Nutella and chocolate drizzle",
    "🥞"
-  ],
-  [
-   "French Toast with Hot Chocolate",
-   "french-toast-hot-chocolate-combo.jpg",
-   "Our two top sellers in one combo",
-   "🍞"
   ]
  ],
  "drink": [
@@ -87,6 +81,15 @@
    "oreo-milkshake.jpg",
    "Thick shake blended with Oreo cookies",
    "🥤"
+  ]
+ ],
+ "combos": [
+  [
+   "French Toast + Hot Chocolate Combo",
+   "french-toast-hot-chocolate-combo.jpg",
+   "Strawberry Chocolate French Toast + Marshmallows Truffle Hot Chocolate",
+   379,
+   430
   ]
  ]
 }

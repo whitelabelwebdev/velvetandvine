@@ -2,7 +2,7 @@
 <html><head><meta charset="utf-8">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--H:1350px;--ph:200px}
+:root{--H:1350px;--ph:150px;--cph:150px}
 html,body{width:1080px;height:var(--H);overflow:hidden}
 body{background:#F7EFE4;color:#3B1F14;font-family:Inter,sans-serif;position:relative}
 .wrap{position:absolute;inset:0;display:flex;flex-direction:column;padding:62px 64px 60px}
@@ -12,24 +12,31 @@ body{background:#F7EFE4;color:#3B1F14;font-family:Inter,sans-serif;position:rela
 .brand b{font:800 36px Bitter,serif}
 .brand small{display:block;font:600 16px Inter;letter-spacing:.14em;text-transform:uppercase;color:#4F6B2E;margin-top:3px}
 .date{background:#3B1F14;color:#F7EFE4;font:700 19px Inter;letter-spacing:.12em;text-transform:uppercase;padding:12px 20px;border-radius:999px}
-.kick{margin-top:40px;font:700 22px Inter;letter-spacing:.2em;text-transform:uppercase;color:#8E2A3B}
-h1{font:800 112px/0.95 Bitter,serif;letter-spacing:-2px;margin-top:10px}
+.kick{margin-top:30px;font:700 22px Inter;letter-spacing:.2em;text-transform:uppercase;color:#8E2A3B}
+h1{font:800 100px/0.95 Bitter,serif;letter-spacing:-2px;margin-top:8px}
 h1 em{font-style:italic;font-weight:500;color:#8E2A3B}
-.list{margin-top:36px;display:flex;flex-direction:column;gap:22px;flex:1}
+.list{margin-top:26px;display:flex;flex-direction:column;gap:16px;flex:1}
 .row{display:flex;align-items:center;gap:28px;background:#fff;border-radius:26px;padding:16px 28px 16px 16px;box-shadow:0 18px 30px -22px rgba(59,31,20,.5)}
 .row img{width:var(--ph);height:var(--ph);border-radius:20px;object-fit:cover;flex:0 0 auto}
 .row .n{font:700 20px Inter;color:#4F6B2E;letter-spacing:.1em;text-transform:uppercase}
-.row b{display:block;font:800 40px/1.1 Bitter,serif;margin-top:4px}
+.row b{display:block;font:800 36px/1.1 Bitter,serif;margin-top:4px}
 .row p{font:500 22px/1.35 Inter;color:#6b4d40;margin-top:6px}
-.cta{margin-top:30px;background:#E23744;color:#fff;border-radius:26px;display:flex;align-items:center;padding:20px 20px 20px 36px;gap:24px}
+.combo{margin-top:18px;position:relative;display:flex;align-items:center;gap:24px;background:#3B1F14;color:#fff;border-radius:26px;padding:16px 24px 16px 16px;border:3px dashed #D9A441}
+.combo img{width:var(--cph);height:var(--cph);border-radius:20px;object-fit:cover}
+.combo .t{flex:1}.combo small{font:800 18px Inter;letter-spacing:.16em;text-transform:uppercase;color:#D9A441}
+.combo b{display:block;font:800 34px/1.1 Bitter,serif;margin:4px 0}
+.combo p{font:500 19px/1.35 Inter;opacity:.88}
+.combo .pr{text-align:center;background:#D9A441;color:#3B1F14;border-radius:20px;padding:12px 18px;flex:0 0 auto}
+.combo .pr s{display:block;font:600 20px Inter;opacity:.7}.combo .pr b{font:800 44px/1 Bitter,serif;margin:2px 0}.combo .pr i{font:800 15px Inter;font-style:normal;letter-spacing:.06em;text-transform:uppercase}
+.cta{margin-top:18px;background:#E23744;color:#fff;border-radius:26px;display:flex;align-items:center;padding:20px 20px 20px 36px;gap:24px}
 .cta .t{flex:1}.cta .t b{display:block;font:800 40px Bitter,serif}.cta .t span{font:500 21px Inter;opacity:.95}
 .qr{background:#fff;border-radius:16px;padding:9px 9px 5px;text-align:center}.qr img{width:120px;height:120px;display:block}.qr small{color:#3B1F14;font:800 11px Inter;letter-spacing:.08em}
-body.story{--H:1920px;--ph:300px}
+body.story{--H:1920px;--ph:250px;--cph:210px}
 body.story .wrap{padding:120px 64px 130px;justify-content:space-between}body.story .list{flex:none}
 body.story h1{font-size:128px}
 body.story .list{gap:30px;margin-top:50px}
 body.story .row b{font-size:44px}
-body.story .cta{margin-top:40px;padding:26px 26px 26px 40px}
+body.story .combo{margin-top:30px}body.story .combo b{font-size:40px}body.story .cta{margin-top:30px;padding:26px 26px 26px 40px}
 body.story .qr img{width:160px;height:160px}
 </style></head><body class="{{MODE}}">
 <div class="wrap">
@@ -41,6 +48,7 @@ body.story .qr img{width:160px;height:160px}
   <h1>Today&rsquo;s <em>specials</em></h1>
   <div class="list">{{ROWS}}
   </div>
+  {{COMBO}}
   <div class="cta"><div class="t"><b>Order now on Zomato</b><span>Search &ldquo;Velvet &amp; Vine&rdquo; or scan &middot; Open till 2 AM</span></div><div class="qr"><img src="qr.png"><small>SCAN TO ORDER</small></div></div>
 </div>
 </body></html>
