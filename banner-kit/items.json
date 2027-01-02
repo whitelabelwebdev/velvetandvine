@@ -1,0 +1,92 @@
+{
+ "savoury": [
+  [
+   "Arrabbiata Pasta",
+   "arrabbiata-pasta.jpg",
+   "Penne in a spicy, tangy tomato sauce",
+   "🍝"
+  ],
+  [
+   "Alfredo Pasta",
+   "alfredo-pasta.jpg",
+   "Creamy white sauce pasta with garlic bread",
+   "🍝"
+  ],
+  [
+   "Pesto Truffle Pasta",
+   "pesto-truffle-pasta.jpg",
+   "Our top seller, tossed in basil pesto",
+   "🍝"
+  ],
+  [
+   "Tandoori Paneer Sandwich",
+   "tandoori-paneer-sandwich.jpg",
+   "Smoky tandoori paneer, toasted golden",
+   "🥪"
+  ],
+  [
+   "Veg Cheese Grilled Sandwich",
+   "veg-cheese-grilled-sandwich.jpg",
+   "Melty cheese and veggies, grilled crisp",
+   "🥪"
+  ],
+  [
+   "Loaded Nachos",
+   "loaded-nachos.jpg",
+   "Crunchy nachos loaded with cheese and salsa",
+   "🧀"
+  ]
+ ],
+ "sweet": [
+  [
+   "Strawberry Chocolate French Toast",
+   "strawberry-chocolate-french-toast.jpg",
+   "Our top seller, with strawberries and chocolate",
+   "🍓"
+  ],
+  [
+   "Triple Strawberry Chocolate",
+   "triple-strawberry-chocolate.jpg",
+   "Strawberries layered with three chocolates",
+   "🍓"
+  ],
+  [
+   "Nutella Crepe",
+   "nutella-crepe.jpg",
+   "Soft crepe with Nutella and chocolate drizzle",
+   "🥞"
+  ],
+  [
+   "French Toast with Hot Chocolate",
+   "french-toast-hot-chocolate-combo.jpg",
+   "Our two top sellers in one combo",
+   "🍞"
+  ]
+ ],
+ "drink": [
+  [
+   "Marshmallows Truffle Hot Chocolate",
+   "marshmallows-truffle-hot-chocolate.jpg",
+   "Rich chocolate truffle, topped with marshmallows",
+   "🍫"
+  ],
+  [
+   "Classic Hot Chocolate",
+   "classic-hot-chocolate.jpg",
+   "Warm, rich and chocolatey",
+   "☕"
+  ],
+  [
+   "Classic Cold Coffee",
+   "classic-cold-coffee.jpg",
+   "Chilled, creamy cold coffee",
+   "🧋"
+  ],
+  [
+   "Oreo Milkshake",
+   "oreo-milkshake.jpg",
+   "Thick shake blended with Oreo cookies",
+   "🥤"
+  ]
+ ]
+}
